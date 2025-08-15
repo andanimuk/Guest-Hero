@@ -1,0 +1,9 @@
+{
+  "name": "Hotel App",
+  "short_name": "Hotel",
+  "display": "standalone",
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#3b8cff",
+  "icons": []
+}
